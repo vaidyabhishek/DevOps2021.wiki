@@ -1,0 +1,5 @@
+# Welcome to the DevOps2021 wiki!
+
+The repository in GIT in Awesome..
+
+image::https://cdn.mos.cms.futurecdn.net/oPBZGVxYZRUbpqkHNXyAYX.jpg[GOW]
